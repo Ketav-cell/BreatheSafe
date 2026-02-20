@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+*.npy
+*.pkl
+*.keras
+breathesafe/results/saved_models/
+breathesafe/results/X_*.npy
+breathesafe/results/Y_*.npy
+breathesafe/results/scaler.pkl
